@@ -1,0 +1,66 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
+  <url><loc>https://envirocarellc.com/</loc><lastmod>2026-05-06</lastmod><changefreq>weekly</changefreq><priority>1.0</priority></url>
+  <url><loc>https://envirocarellc.com/about/</loc><changefreq>monthly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://envirocarellc.com/contact/</loc><changefreq>monthly</changefreq><priority>0.9</priority></url>
+  <url><loc>https://envirocarellc.com/special-offers/</loc><changefreq>weekly</changefreq><priority>0.9</priority></url>
+  <url><loc>https://envirocarellc.com/bundle-services/</loc><changefreq>monthly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://envirocarellc.com/pest-library/</loc><changefreq>monthly</changefreq><priority>0.85</priority></url>
+
+  <!-- Core Services -->
+  <url><loc>https://envirocarellc.com/pest-control/</loc><priority>0.9</priority></url>
+  <url><loc>https://envirocarellc.com/termite-control/</loc><priority>0.9</priority></url>
+  <url><loc>https://envirocarellc.com/mosquito-control/</loc><priority>0.9</priority></url>
+  <url><loc>https://envirocarellc.com/tick-control/</loc><priority>0.9</priority></url>
+
+  <!-- Specialty -->
+  <url><loc>https://envirocarellc.com/fire-ant-control/</loc><priority>0.7</priority></url>
+  <url><loc>https://envirocarellc.com/bee-wasp-control/</loc><priority>0.7</priority></url>
+  <url><loc>https://envirocarellc.com/rodent-control/</loc><priority>0.7</priority></url>
+
+  <!-- Birmingham Cities -->
+  <url><loc>https://envirocarellc.com/birmingham/</loc><priority>0.9</priority></url>
+  <url><loc>https://envirocarellc.com/hoover/</loc><priority>0.9</priority></url>
+  <url><loc>https://envirocarellc.com/vestavia-hills/</loc><priority>0.9</priority></url>
+  <url><loc>https://envirocarellc.com/mountain-brook/</loc><priority>0.9</priority></url>
+  <url><loc>https://envirocarellc.com/homewood/</loc><priority>0.9</priority></url>
+  <url><loc>https://envirocarellc.com/alabaster/</loc><priority>0.9</priority></url>
+  <url><loc>https://envirocarellc.com/chelsea/</loc><priority>0.85</priority></url>
+  <url><loc>https://envirocarellc.com/pelham/</loc><priority>0.85</priority></url>
+  <url><loc>https://envirocarellc.com/mt-laurel/</loc><priority>0.9</priority></url>
+  <url><loc>https://envirocarellc.com/greystone/</loc><priority>0.9</priority></url>
+  <url><loc>https://envirocarellc.com/inverness/</loc><priority>0.9</priority></url>
+  <url><loc>https://envirocarellc.com/helena/</loc><priority>0.85</priority></url>
+  <url><loc>https://envirocarellc.com/liberty-park/</loc><priority>0.9</priority></url>
+  <url><loc>https://envirocarellc.com/cahaba-heights/</loc><priority>0.9</priority></url>
+  <url><loc>https://envirocarellc.com/brook-highland/</loc><priority>0.9</priority></url>
+  <url><loc>https://envirocarellc.com/trussville/</loc><priority>0.85</priority></url>
+
+  <!-- Lake Martin -->
+  <url><loc>https://envirocarellc.com/lake-martin/</loc><priority>0.95</priority></url>
+  <url><loc>https://envirocarellc.com/alexander-city/</loc><priority>0.9</priority></url>
+  <url><loc>https://envirocarellc.com/dadeville/</loc><priority>0.85</priority></url>
+  <url><loc>https://envirocarellc.com/eclectic/</loc><priority>0.85</priority></url>
+  <url><loc>https://envirocarellc.com/auburn/</loc><priority>0.9</priority></url>
+
+  <!-- Huntsville -->
+  <url><loc>https://envirocarellc.com/huntsville/</loc><priority>0.9</priority></url>
+  <url><loc>https://envirocarellc.com/madison/</loc><priority>0.9</priority></url>
+  <url><loc>https://envirocarellc.com/athens/</loc><priority>0.85</priority></url>
+  <url><loc>https://envirocarellc.com/decatur/</loc><priority>0.85</priority></url>
+  <url><loc>https://envirocarellc.com/hartselle/</loc><priority>0.85</priority></url>
+  <url><loc>https://envirocarellc.com/hampton-cove/</loc><priority>0.9</priority></url>
+
+  <!-- Pest Library -->
+  <url><loc>https://envirocarellc.com/pest-library/ants/</loc><priority>0.7</priority></url>
+  <url><loc>https://envirocarellc.com/pest-library/cockroaches/</loc><priority>0.7</priority></url>
+  <url><loc>https://envirocarellc.com/pest-library/spiders/</loc><priority>0.7</priority></url>
+  <url><loc>https://envirocarellc.com/pest-library/ticks/</loc><priority>0.75</priority></url>
+  <url><loc>https://envirocarellc.com/pest-library/mosquitoes/</loc><priority>0.75</priority></url>
+  <url><loc>https://envirocarellc.com/pest-library/termites/</loc><priority>0.8</priority></url>
+  <url><loc>https://envirocarellc.com/pest-library/centipedes/</loc><priority>0.65</priority></url>
+  <url><loc>https://envirocarellc.com/pest-library/crickets/</loc><priority>0.65</priority></url>
+  <url><loc>https://envirocarellc.com/pest-library/millipedes/</loc><priority>0.65</priority></url>
+  <url><loc>https://envirocarellc.com/pest-library/silverfish/</loc><priority>0.65</priority></url>
+  <url><loc>https://envirocarellc.com/pest-library/rodents/</loc><priority>0.75</priority></url>
+</urlset>
