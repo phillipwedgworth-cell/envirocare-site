@@ -1,0 +1,56 @@
+{
+  "$schema": "https://openapi.vercel.sh/vercel.json",
+  "cleanUrls": true,
+  "trailingSlash": false,
+  "redirects": [
+    {
+      "source": "/services",
+      "destination": "/pest-control",
+      "permanent": false
+    },
+    {
+      "source": "/cities",
+      "destination": "/service-areas",
+      "permanent": false
+    },
+    {
+      "source": "/rodent-control",
+      "destination": "/pest-rodents",
+      "permanent": false
+    },
+    {
+      "source": "/pest-library",
+      "destination": "/pest-library-index",
+      "permanent": false
+    }
+  ],
+  "rewrites": [
+    {
+      "source": "/pest-library/:slug",
+      "destination": "/pest-:slug"
+    }
+  ],
+  "headers": [
+    {
+      "source": "/(.*)",
+      "headers": [
+        { "key": "X-Content-Type-Options", "value": "nosniff" },
+        { "key": "X-Frame-Options", "value": "DENY" },
+        { "key": "Referrer-Policy", "value": "strict-origin-when-cross-origin" },
+        { "key": "Permissions-Policy", "value": "camera=(), microphone=(), geolocation=()" }
+      ]
+    },
+    {
+      "source": "/(.*).(jpg|jpeg|png|gif|svg|webp|ico)",
+      "headers": [
+        { "key": "Cache-Control", "value": "public, max-age=31536000, immutable" }
+      ]
+    },
+    {
+      "source": "/(.*).(css|js)",
+      "headers": [
+        { "key": "Cache-Control", "value": "public, max-age=31536000, immutable" }
+      ]
+    }
+  ]
+}
